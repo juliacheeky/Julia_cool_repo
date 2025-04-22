@@ -1,1 +1,3 @@
-print('hiii slay world')
+print('hiii slayyyyy world')
+
+print('hello world')
